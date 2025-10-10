@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Henny+Penny&family=Mouse+Memoirs&display=swap');
+body {
+  margin: 0;
+  font-family: Mouse Memoirs, Henny Penny, Fredoka;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  width: 100%;
+  background: #deee81;
+  color: rgb(0, 0, 0);
+  font-size: larger;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  padding: 1rem 0;
+}
+
+.logo {
+  height: 120px;
+  width: 120px;
+  margin-right: 1.5rem;
+  flex-shrink: 0;
+}
+
+.header-title {
+  flex: 1;
+  text-align: center;
+  margin: 0;
+  margin-left: 0px;
+}
+
+.nav {
+  width: 100%;
+  background: #b69d2e;
+  color: #ffffff;
+  padding: 0.5rem 0;
+  text-align: center;
+}
+
+.main {
+  display: flex;
+  width: 100%;
+  min-height: 300px;
+  flex: 1;
+}
+
+.section {
+  padding: 2rem;
+  color:black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+}
+
+.section.left {
+  flex: 1;
+  background: #deee81;
+  height: auto;
+}
+
+.section.center {
+  flex: 4;
+  background: #deee81;
+    height: auto;
+}
+
+
+
+.footer {
+  width: 100%;
+  background: #000000;
+  color: rgb(255, 255, 255);
+  padding: 0.5px;
+  text-align: center;
+  margin-top: auto;
+ 
+}
+
+.navbox {
+  background-color: black;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+}
+
+.maintext {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 1rem;
+  text-align: center;
+  background-color: #e5ebc7;
+}
