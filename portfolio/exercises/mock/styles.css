@@ -1,6 +1,13 @@
 @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Henny+Penny&family=Mouse+Memoirs&display=swap');
+
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
 body {
   margin: 0;
+  padding:0;
   font-family: Mouse Memoirs, Henny Penny, Fredoka;
   min-height: 100vh;
   display: flex;
@@ -58,15 +65,21 @@ body {
 }
 
 .section.left {
-  flex: 1;
+
+  flex: 20%;
   background: #deee81;
   height: auto;
 }
 
 .section.center {
-  flex: 4;
+  flex:80%;
+  display:grid;
+  grid-template-columns: 1fr 1fr;
   background: #deee81;
     height: auto;
+  gap: 20px;
+ 
+  
 }
 
 
@@ -92,5 +105,42 @@ body {
   margin: 0 auto;
   padding: 1rem;
   text-align: center;
-  background-color: #e5ebc7;
+
+  font-size: 1.2rem;
 }
+
+.maindiv {
+  border: 2px solid black;
+  color:#1d3c46;
+  padding: 1rem;
+  background-color: #f0f0f0;
+  border-radius: 10px;
+  text-align: center;
+  
+}
+
+.pet_rat {
+  float: none;
+  margin-left: 2rem;
+  border-radius: 50%;
+}
+
+.joketext {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 1rem;
+  text-align: center;
+
+  font-size: 1.2rem;
+  font-family:Henny Penny;
+}
+
+.slogan {
+  font-size: 2rem;
+  background-color: #deee81;
+  color: rgb(71, 49, 49);
+  
+  
+  
+}
+
