@@ -1,0 +1,140 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+.body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'IBM Plex Sans', sans-serif;
+    background-color: skyblue
+}
+
+.header-title {
+    font-size: 1.5em;
+    color: #ffffff;
+    background-color: skyblue;
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+}
+
+.main {
+    display: flex;
+    flex-direction: column;
+    background-color: skyblue;
+}
+
+.first-card {
+   size:100px;
+}
+
+.row {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    margin: 20px;
+}
+
+.card {
+    position: relative;
+    width: 250px;
+    height: 250px;
+    overflow: hidden;
+    border-radius: 16px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+    background: #fff;
+    transition: box-shadow 0.3s;
+}
+
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: 16px;
+}
+
+.card-text {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.7);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.3s;
+    font-size: 1em;
+    padding: 20px;
+    text-align: center;
+    border-radius: 16px;
+}
+
+.card:hover .card-text {
+    opacity: 1;
+}
+
+.card-row {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 24px;
+    overflow-x: scroll;
+    overflow-y: hidden;
+    padding-bottom: 16px;
+    scrollbar-width: thin;
+    scrollbar-color: #888 #eee;
+    width: auto;
+    box-sizing: border-box;
+}
+
+.card-row::-webkit-scrollbar {
+    height: 8px;
+}
+.card-row::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 4px;
+}
+.card-row::-webkit-scrollbar-track {
+    background: #eee;
+    border-radius: 4px;
+}
+
+.logo {
+    display: block;
+    width: auto;
+    height: auto;
+    object-fit: contain; /* show whole image, no cropping */
+    object-position: center;
+    margin: 0;
+    padding: 0;
+    background: #fff; /* optional: fill empty space with white */
+}
+
+.movies {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 24px;
+    justify-content: flex-start;
+    align-items: flex-start;
+    
+}
+
+.movies .card-row {
+    display: contents;
+}
+
+.movies .card {
+    margin: 0;
+}
+
+.movies {
+    background-color: skyblue;
+}
