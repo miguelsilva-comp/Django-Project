@@ -1,0 +1,55 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+.body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    
+}
+
+.header{
+    flex: 10%;
+    background-color: #c73131;
+    color: white;
+    
+    text-align: center;
+    width: 100%;
+    
+
+
+}
+
+.main{
+    flex : 80%;
+    font-size: 12px;
+    background-color: #0ff52e;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.footer{
+    flex: 10%;
+    background-color: #333;
+    color: white;
+    text-align: center;
+    width: 100%;
+  
+    
+    
+    
+}
+
+.intro{
+    background-color: #28b9e9;
+    border : 2px solid black;
+    margin: 35px;
+    
+}
