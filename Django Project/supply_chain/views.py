@@ -1,7 +1,7 @@
 from django.http import HttpResponse
 from django.shortcuts import render
 
-from supply_chain.models import Council
+from .models import Council
 
 
 def hello_world_index(request):
