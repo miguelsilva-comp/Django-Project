@@ -7,3 +7,6 @@ class CouncilAdmin(admin.ModelAdmin):
     prepopulated_fields = {"slug": ("name",)}
 
 admin.site.register(Council, CouncilAdmin)
+
+#user:miguel
+#pass: 123

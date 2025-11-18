@@ -2,6 +2,9 @@
     There are no councils in the database.
 {% else %}
     {% for council in councils %}
-        {{ council.name }} <br/>
+
+    <li><a href="{% url 'supply_chain:detail' council.id %}">{{ council.name }}</a></li>
+
+        <br/>
     {% endfor %}
 {% endif %}

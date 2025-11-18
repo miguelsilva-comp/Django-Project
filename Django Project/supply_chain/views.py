@@ -17,3 +17,11 @@ def all_councils(request):
 
     return render(request, 'supply_chain/all_councils_list.html', context)
 
+def detail_council(request, council_id):
+    council = Council.objects.get(id=council_id)
+    context = {
+        'council': council,
+    }
+    return render(request, 'supply_chain/detail_council.html', context)
+
+
