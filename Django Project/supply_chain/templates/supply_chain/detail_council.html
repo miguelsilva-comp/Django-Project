@@ -1,1 +1,26 @@
-This is the page for {{council.name}}
+<!doctype html>
+<html lang="en">
+<head>
+    {% load static %}
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>{{ council.name }} details</title>
+    <link rel="stylesheet" href="{% static 'supply_chain/detail_council.css' %}"/>
+</head>
+
+<body>
+
+<div class="council-card">
+    <div class="card-header">
+        {{ council.name }} Council
+    </div>
+
+    <div class="card-details">
+        <p> Council Contact: {{ council.contact }}</p>
+        <p> Contact Email: {{ council.contact_email }}</p>
+    </div>
+</div>
+
+
+</body>
+</html>

@@ -1,19 +1,55 @@
-<h1>All Councils</h1>
-        
+<!doctype html>
+<html lang="en">
+<head>
+    {% load static %}
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>All Councils</title>
+    <link rel="stylesheet" href="{% static 'supply_chain/all_councils.css' %}"/>
+</head>
+
+<body>
+<main class="page">
+
+    <header class="header">
+
+        <h1>All Councils</h1>
+
+    </header>
+
+
+    <section class="council-list">
+
         {% if not councils %}
-    There are no councils in the database.
-{% else %}
-    {% for council in councils %}
 
-    <li><a href="{% url 'supply_chain:detail' council.id %}">{{ council.name }} Council</a></li>
+        <p class="empty-message">There are no councils in the database.</p>
 
-        <br/>
-    {% endfor %}
-{% endif %}
+        {% else %}
 
+        <ul>
 
+            {% for council in councils %}
 
+            <li class="council-item">
 
+                <a href="{% url 'supply_chain:detail' council.id %}" class="council-link">
+
+                    {{ council.name }} Council
+
+                </a>
+
+            </li>
+
+            {% endfor %}
+
+        </ul>
+
+        {% endif %}
+
+    </section>
+</main>
+</body>
+</html>
 
 
 

@@ -4,8 +4,8 @@ from django.shortcuts import render
 from .models import Council
 
 
-def hello_world_index(request):
-    return HttpResponse("Hello World! This is the main index of the Suppy Chain project")
+def index(request):
+    return render(request, 'supply_chain/index.html')
 
 
 def all_councils(request):

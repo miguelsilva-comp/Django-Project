@@ -1,0 +1,57 @@
+
+.council-card {
+    width: 350px;
+    margin: 40px auto;
+    padding: 20px;
+
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.council-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+}
+
+
+.card-header {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #2a4861;
+    margin-bottom: 10px;
+}
+
+
+.card-details {
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+
+    transition: max-height 0.4s ease, opacity 0.3s ease;
+}
+
+
+.council-card:hover .card-details {
+    max-height: 200px;
+    opacity: 1;
+}
+
+
+.card-details p {
+    margin: 0;
+    padding: 6px 0;
+    font-size: 1.1rem;
+    color: #1d3557;
+}
