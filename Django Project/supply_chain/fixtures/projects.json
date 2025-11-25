@@ -1,0 +1,123 @@
+[
+  {
+    "model": "supply_chain.project",
+    "pk": 1,
+    "fields": {
+      "title": "Estate Construction",
+      "description": "New construction of council estate housing.",
+      "budget": 5000000,
+      "council": 1,
+      "created_at": "2025-11-25T11:51:26.492Z",
+      "updated_at": "2025-11-25T11:51:26.492Z"
+    }
+  },
+  {
+    "model": "supply_chain.project",
+    "pk": 2,
+    "fields": {
+      "title": "High Street Regeneration",
+      "description": "Revitalisation of the town centre including pavements, lighting, and shopfront improvements.",
+      "budget": 2400000,
+      "council": 1,
+      "created_at": "2025-11-25T12:01:26.492Z",
+      "updated_at": "2025-11-25T12:01:26.492Z"
+    }
+  },
+  {
+    "model": "supply_chain.project",
+    "pk": 3,
+    "fields": {
+      "title": "Primary School Expansion",
+      "description": "Construction of new classrooms and expanded facilities to accommodate rising pupil numbers.",
+      "budget": 950000,
+      "council": 2,
+      "created_at": "2025-11-25T12:03:11.492Z",
+      "updated_at": "2025-11-25T12:03:11.492Z"
+    }
+  },
+  {
+    "model": "supply_chain.project",
+    "pk": 4,
+    "fields": {
+      "title": "Local Road Resurfacing Programme",
+      "description": "Resurfacing of priority roads across the borough as part of annual highways maintenance.",
+      "budget": 1800000,
+      "council": 3,
+      "created_at": "2025-11-25T12:05:22.492Z",
+      "updated_at": "2025-11-25T12:05:22.492Z"
+    }
+  },
+  {
+    "model": "supply_chain.project",
+    "pk": 5,
+    "fields": {
+      "title": "Flood Defence Improvements",
+      "description": "Upgrades to river barriers and drainage infrastructure to reduce flood risk.",
+      "budget": 3200000,
+      "council": 4,
+      "created_at": "2025-11-25T12:07:01.492Z",
+      "updated_at": "2025-11-25T12:07:01.492Z"
+    }
+  },
+  {
+    "model": "supply_chain.project",
+    "pk": 6,
+    "fields": {
+      "title": "Public Park Renovation",
+      "description": "Refurbishment of play areas, landscaping, and installation of CCTV in a major public park.",
+      "budget": 700000,
+      "council": 2,
+      "created_at": "2025-11-25T12:09:26.492Z",
+      "updated_at": "2025-11-25T12:09:26.492Z"
+    }
+  },
+  {
+    "model": "supply_chain.project",
+    "pk": 7,
+    "fields": {
+      "title": "Waste Recycling Centre Upgrade",
+      "description": "Expansion of the local household waste recycling centre to improve capacity and traffic flow.",
+      "budget": 1400000,
+      "council": 5,
+      "created_at": "2025-11-25T12:12:12.492Z",
+      "updated_at": "2025-11-25T12:12:12.492Z"
+    }
+  },
+  {
+    "model": "supply_chain.project",
+    "pk": 8,
+    "fields": {
+      "title": "Leisure Centre Modernisation",
+      "description": "Refurbishment of gym, swimming facilities, and energy-efficient upgrades.",
+      "budget": 2100000,
+      "council": 1,
+      "created_at": "2025-11-25T12:14:06.492Z",
+      "updated_at": "2025-11-25T12:14:06.492Z"
+    }
+  },
+  {
+    "model": "supply_chain.project",
+    "pk": 9,
+    "fields": {
+      "title": "Council IT Modernisation Programme",
+      "description": "Upgrade of digital systems, cybersecurity improvements, and cloud migration.",
+      "budget": 600000,
+      "council": 4,
+      "created_at": "2025-11-25T12:17:55.492Z",
+      "updated_at": "2025-11-25T12:17:55.492Z"
+    }
+  },
+  {
+    "model": "supply_chain.project",
+    "pk": 10,
+    "fields": {
+      "title": "Town Car Park Redevelopment",
+      "description": "Conversion of outdated multi-storey car park into a safer, more modern facility with EV charging points.",
+      "budget": 1750000,
+      "council": 6,
+      "created_at": "2025-11-25T12:20:32.492Z",
+      "updated_at": "2025-11-25T12:20:32.492Z"
+    }
+  }
+]
+

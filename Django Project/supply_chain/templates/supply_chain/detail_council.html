@@ -21,6 +21,33 @@
     </div>
 </div>
 
+<div class="projects-container">
+
+    {% if not projects %}
+
+    <p class="empty-message">
+
+        There are no projects for {{ council.name }} council in the database.
+    </p>
+
+    {% else %}
+
+    {% for project in projects %}
+
+    <div class="project-card">
+
+        <h3 class="project-title">{{ project.title }}</h3>
+        <div class="project-details">
+            <p> Description: {{ project.description }} </p>
+            <p> Budget: £{{ project.budget }} </p>
+        </div>
+    </div>
+
+    {% endfor %}
+
+    {% endif %}
+</div>
+
 
 </body>
 </html>
