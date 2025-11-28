@@ -12,9 +12,11 @@ def index(request):
 
 def all_councils(request):
     councils = Council.objects.all()
+    project = Project.objects.last()
 
     context = {
         'councils': councils,
+        'project': project,
     }
 
     return render(request, 'supply_chain/all_councils_list.html', context)

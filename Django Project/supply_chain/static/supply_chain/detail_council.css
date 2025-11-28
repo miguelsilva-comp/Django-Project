@@ -1,3 +1,12 @@
+main {
+    min-height: 60vh;
+}
+
+
+
+
+
+
 
 .council-card {
     width: 350px;
@@ -105,3 +114,16 @@
     margin-top: 40px;
 }
 
+.footer {
+    text-align: left;
+    min-height: 50px;
+}
+
+.back-icon{
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.back-icon:hover {
+    transform: translateY(-10px);
+}

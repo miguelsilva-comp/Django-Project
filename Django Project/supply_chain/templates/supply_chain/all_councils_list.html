@@ -9,7 +9,15 @@
 </head>
 
 <body>
+
+   
+
+    <a href="{% url 'supply_chain:index' %}" ><img src="{% static 'supply_chain/images/home-removebg.png' %}" class="home-icon" style="width:100px;height:120px;float:left;margin-left:10px;"></a>
+
+
 <main class="page">
+
+   
 
     <header class="header">
 
@@ -29,6 +37,7 @@
         <ul>
 
             {% for council in councils %}
+            <li>
 
             <li class="council-item">
 
@@ -37,10 +46,18 @@
                     {{ council.name }} Council
 
                 </a>
+            </li>
+                <li style="float:right;font-family: Arial, sans-serif;">
+
+                   <span style="font-size: 14px;">
+                 &nbsp;&nbsp;Projects: {{ council.project_set.count }} </span>
+               </li>
 
             </li>
 
             {% endfor %}
+
+            
 
         </ul>
 

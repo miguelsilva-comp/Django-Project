@@ -13,7 +13,6 @@ body {
     padding: 20px;
     display: flex;
     flex-direction: column;
-    align-items: center;
     gap: 20px;
 }
 
@@ -71,3 +70,17 @@ body {
     color: #666;
     text-align: center;
 }
+
+.home-icon {
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.home-icon:hover {
+    transform: translateY(-10px);
+    
+}
+
+
+
+
