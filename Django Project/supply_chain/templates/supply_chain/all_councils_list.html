@@ -1,23 +1,35 @@
+{% extends "supply_chain/index.html" %}
+
 <!doctype html>
+
 <html lang="en">
 <head>
     {% load static %}
     <meta charset="UTF-8"/>
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-    <title>All Councils</title>
+    <title>All Councils</title>#
+    {% block extra_css %}
     <link rel="stylesheet" href="{% static 'supply_chain/all_councils.css' %}"/>
+    {% endblock %}
+
+
+
 </head>
+{% block content %}
+
+
 
 <body>
 
-   
 
-    <a href="{% url 'supply_chain:index' %}" ><img src="{% static 'supply_chain/images/home-removebg.png' %}" class="home-icon" style="width:100px;height:120px;float:left;margin-left:10px;"></a>
+<a href="{% url 'supply_chain:index' %}"><img src="{% static 'supply_chain/images/home-removebg.png' %}"
+                                              class="home-icon"
+                                              style="width:100px;height:120px;float:left;margin-left:10px;"></a>
 
 
 <main class="page">
 
-   
+
 
     <header class="header">
 
@@ -47,25 +59,27 @@
 
                 </a>
             </li>
-                <li style="float:right;font-family: Arial, sans-serif;">
+            <li style="float:right;font-family: Arial, sans-serif;">
 
                    <span style="font-size: 14px;">
                  &nbsp;&nbsp;Projects: {{ council.project_set.count }} </span>
-               </li>
+            </li>
 
             </li>
 
             {% endfor %}
 
-            
 
         </ul>
 
         {% endif %}
 
     </section>
+
+
 </main>
 </body>
+{% endblock %}
 </html>
 
 

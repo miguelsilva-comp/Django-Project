@@ -1,18 +1,42 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
+    {% load static %}
     <meta charset="UTF-8">
-    <title>Home</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Home{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'supply_chain/index.css' %}"/>
+     {% block extra_css %}
+    {% endblock %}
+
+
 </head>
 <body>
 
-<h1>Welcome to the Supply Chain System</h1>
+    <header>
+        <h1>Home</h1>
+        <nav>
+            <a href="#">Nav</a>
+            <a href="#">Example</a>
+        </nav>
+    </header>
+    {% block content %}
 
-<p>
-    <a href="{% url 'supply_chain:councils' %}">
-        View Council List
-    </a>
-</p>
+    <main>
+
+        <a class="link" href="{% url 'supply_chain:councils' %}">Click to View All Councils </a>
+
+    </main>
+{% endblock %}
+    <footer>
+
+
+      <p>© 2025 UK Council Projects</p>
+
+
+    </footer>
 
 </body>
 </html>
+
+

@@ -1,12 +1,21 @@
+{% extends "supply_chain/index.html" %}
+
 <!doctype html>
+
 <html lang="en">
 <head>
     {% load static %}
     <meta charset="UTF-8"/>
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <title>{{ council.name }} details</title>
+    {% block extra_css %}
     <link rel="stylesheet" href="{% static 'supply_chain/detail_council.css' %}"/>
+    {% endblock %}
+
 </head>
+
+ {% block content %}
+
 
 <body>
 
@@ -52,9 +61,10 @@
 
 
 
-<footer class="footer">
-     <a href="{% url 'supply_chain:councils' %}"><img src="{% static 'supply_chain/images/back-removebg.png' %}" class="back-icon" style="width:100px;height:100px;float:left;margin-left:10px;"></a>
-</footer>
+
+<a href="{% url 'supply_chain:councils' %}"><img src="{% static 'supply_chain/images/back-removebg.png' %}" class="back-icon" style="width:100px;height:100px;float:left;margin-left:10px;"></a>
+
 
 </body>
+ {% endblock %}
 </html>
