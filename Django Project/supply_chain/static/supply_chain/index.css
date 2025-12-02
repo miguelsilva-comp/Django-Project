@@ -9,7 +9,6 @@ body {
     display: flex;
     flex-direction: column;
     min-height: 100vh;
-
     font-family: Arial, Helvetica, sans-serif;
     background: #f5f7fa;
     color: #333;
@@ -17,12 +16,11 @@ body {
 
 main {
     flex: 1;
-    max-width: 800px;
     margin: auto;
-    padding: 20px;
     display: flex;
-    align-items: center;
+    align-items: flex-start;
     gap: 20px;
+    padding: 20px 20px 200px;
 }
 
 
@@ -82,10 +80,29 @@ footer {
 .home-icon {
     cursor: pointer;
     transition: transform 0.2s ease;
+
 }
 
 .home-icon:hover {
     transform: translateY(-10px);
 
 }
+
+.about{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.gov-icon{
+    height: 146px;
+    width:345px;
+    align-self: flex-end;
+    position:absolute;
+    left:0;
+    bottom:100px;
+}
+
+
 

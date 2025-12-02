@@ -11,12 +11,60 @@
 
 {% block content %}
 
+<body>
+
+
+
 <a href="{% url 'supply_chain:index' %}"><img src="{% static 'supply_chain/images/home-removebg.png' %}"
                                               class="home-icon"
-                                              style="width:100px;height:120px;float:left;margin-left:10px;"></a>
+                                              style="width:100px;height:120px;float:left;"></a>
 
-fill in
+<main>
 
 
+<div class="about">
+
+
+<div>
+<h1>About This Service</h1>
+
+<p>This website provides a central, transparent view of government-funded projects delivered in partnership with local
+councils across the United Kingdom. Our aim is to make it easier for residents, councils, and stakeholders to explore
+how public investment is being used to strengthen communities, improve local services, and support long-term regional
+development.</p>
+
+    </div>
+
+    <div>
+
+<h1>Through this platform, you can:</h1>
+<ul>
+
+
+<li>Discover ongoing and completed projects in areas such as transport, housing, regeneration, digital infrastructure,
+public health, and environmental sustainability.</li>
+
+<li>View project details, including objectives, timelines, funding sources, and delivery partners.</li>
+
+<li>Track progress and outcomes, helping ensure accountability and effective use of public funds.</li>
+
+<li>Learn about best practices and innovations that support local growth and community wellbeing.</li>
+
+    </ul>
+        </div>
+<br>
+    <div>
+
+<p>This service is part of the government’s commitment to openness, collaboration, and empowering local authorities to
+deliver meaningful improvements for the people they serve. Our goal is to provide clear, accessible information that
+highlights the impact of public investment across the UK.</p>
+        </div>
+    </div>
+<img src="{% static 'supply_chain/images/uk-gov-icon.png' %}" class="gov-icon">
+</main>
+
+
+
+</body>
 
 {% endblock %}
