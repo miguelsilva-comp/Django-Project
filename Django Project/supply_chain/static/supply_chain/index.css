@@ -79,3 +79,13 @@ footer {
     margin-bottom: 50vh;
 }
 
+.home-icon {
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.home-icon:hover {
+    transform: translateY(-10px);
+
+}
+
