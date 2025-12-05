@@ -12,6 +12,7 @@ body {
     font-family: Arial, Helvetica, sans-serif;
     background: #f5f7fa;
     color: #333;
+    padding-bottom: 100px;
 }
 
 main {
@@ -20,7 +21,7 @@ main {
     display: flex;
     align-items: flex-start;
     gap: 20px;
-    padding: 20px 20px 200px;
+    padding: 20px;
 }
 
 
@@ -88,7 +89,7 @@ footer {
 
 }
 
-.about{
+.about_contact{
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -99,9 +100,9 @@ footer {
     height: 146px;
     width:345px;
     align-self: flex-end;
-    position:absolute;
+    position: absolute;
     left:0;
-    bottom:100px;
+    bottom: 0px;
 }
 
 

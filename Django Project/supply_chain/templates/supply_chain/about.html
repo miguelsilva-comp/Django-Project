@@ -17,12 +17,12 @@
 
 <a href="{% url 'supply_chain:index' %}"><img src="{% static 'supply_chain/images/home-removebg.png' %}"
                                               class="home-icon"
-                                              style="width:100px;height:120px;float:left;"></a>
+                                              style="width:100px;height:120px;float:left;margin-left:10px;"></a>
 
 <main>
 
 
-<div class="about">
+<div class="about_contact">
 
 
 <div>
@@ -58,8 +58,15 @@ public health, and environmental sustainability.</li>
 <p>This service is part of the government’s commitment to openness, collaboration, and empowering local authorities to
 deliver meaningful improvements for the people they serve. Our goal is to provide clear, accessible information that
 highlights the impact of public investment across the UK.</p>
-        </div>
-    </div>
+
+<p> This service is available for the following councils:</p>
+<ul>
+    {% for council in councils %}
+    <li><strong>{{ council.name }}</strong></li>
+    {% endfor %}
+</ul>
+</div>
+</div>
 <img src="{% static 'supply_chain/images/uk-gov-icon.png' %}" class="gov-icon">
 </main>
 

@@ -35,13 +35,19 @@ def detail_council(request, council_id):
     return render(request, 'supply_chain/detail_council.html', context)
 
 def about(request):
+
     councils = Council.objects.all()
     context = {
         'councils': councils,
     }
-    return render(request, 'supply_chain/about.html')
+    return render(request, 'supply_chain/about.html', context)
 
 def contact(request):
-    return render(request, 'supply_chain/contact.html')
+
+    councils = Council.objects.all()
+    context = {
+        'councils': councils,
+    }
+    return render(request, 'supply_chain/contact.html', context)
 
 

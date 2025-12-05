@@ -11,11 +11,53 @@
 
 {% block content %}
 
+<body>
+
+
+
+
 <a href="{% url 'supply_chain:index' %}"><img src="{% static 'supply_chain/images/home-removebg.png' %}"
                                               class="home-icon"
                                               style="width:100px;height:120px;float:left;margin-left:10px;"></a>
 
-fill in
+<main>
+    <div class="about_contact">
+        <div>
+<h1>Contact Us</h1>
+<p>The UK government is committed to ensuring that public services are accessible to all citizens. If you have any questions,
+feedback, or require assistance regarding our services, please do not hesitate to reach out to us through the contact
+information provided below.</p>
+</div>
+<div>
+<p><strong> For general inquiries:</strong></p>
+
+<p><strong>Email: </strong>info@uk.gov.uk</p>
+<p><strong>Phone number: </strong>+44 20 7946 0000</p>
+<p><strong>Mailing Address: </strong>UK Government, 10 Downing Street
+</div>
+
+<div>
+<p><strong>For inquiries related to local councils or specific projects, please contact the relevant council directly. Below is a list
+of councils you can reach out to:</strong></p>
+
+<ul>
+    {% for council in councils %}
+    <li><strong>{{ council.name }}</strong> - {{council.contact_email}}</li>
+    {% endfor %}
+</ul>
+</div>
+    
+
+
+
+</div>
+
+<img src="{% static 'supply_chain/images/uk-gov-icon.png' %}" class="gov-icon">
+</main>
+
+
+
+</body>
 
 
 
