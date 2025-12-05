@@ -11,7 +11,6 @@
 
 {% block content %}
 
-<body>
 
 
 
@@ -40,24 +39,41 @@ information provided below.</p>
 <p><strong>For inquiries related to local councils or specific projects, please contact the relevant council directly. Below is a list
 of councils you can reach out to:</strong></p>
 
-<ul>
+<table>
+    <tr>
+        <th>Council Name</th>
+        <th>Contact</th>
+        <th>Contact Email</th>
+    </tr>
     {% for council in councils %}
-    <li><strong>{{ council.name }}</strong> - {{council.contact_email}}</li>
+    <tr>
+        <td>{{ council.name }}</td>
+        <td>{{council.contact}}</td>
+        <td>{{ council.contact_email }}</td>
+       
+    </tr>
     {% endfor %}
-</ul>
+    </table>
+    
 </div>
     
 
 
 
+<div>
+<img src="{% static 'supply_chain/images/uk-gov-icon.png' %}" class="gov-icon">
 </div>
 
-<img src="{% static 'supply_chain/images/uk-gov-icon.png' %}" class="gov-icon">
+</div>
+
+
 </main>
 
 
 
-</body>
+
+
+
 
 
 
