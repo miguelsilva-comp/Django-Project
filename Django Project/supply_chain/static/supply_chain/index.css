@@ -95,6 +95,7 @@ footer {
     flex-direction: column;
     justify-content: center;
     align-items: flex-start;
+    gap: 40px;
 
 }
 
@@ -109,19 +110,25 @@ footer {
 table,th,td{
     border-bottom: 1px solid black;
     border-collapse: collapse;
+
     
 
     
 }
 
 th,td{
-    padding: 10px;
-    padding-right:100px;
+    padding: 10px 100px 10px 10px;
     text-align: left;
 }
 
 tr:hover{
     background-color: #b1d2e6;
+}
+
+.population_table{
+    display:flex;
+    flex-direction: column;
+
 }
 
 

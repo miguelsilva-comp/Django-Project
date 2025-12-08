@@ -7,6 +7,7 @@
       "contact": "Bob Builder",
       "contact_email": "bob@poppleton.gov.uk",
       "slug": "poppleton",
+      "population": 2500,
       "created_at": "2025-11-24T13:00:00.000Z",
       "updated_at": "2025-11-24T13:00:00.000Z"
     }
@@ -19,6 +20,7 @@
       "contact": "Derek Digger",
       "contact_email": "d.digger@huddersfield.gov.uk",
       "slug": "huddersfield",
+      "population": 162000,
       "created_at": "2025-11-24T13:00:00.000Z",
       "updated_at": "2025-11-24T13:00:00.000Z"
     }
@@ -31,6 +33,7 @@
       "contact": "Derek Dale",
       "contact_email": "derek@durham.gov.uk",
       "slug": "durham-county",
+      "population": 530000,
       "created_at": "2025-11-24T13:00:00.000Z",
       "updated_at": "2025-11-24T13:00:00.000Z"
     }
@@ -43,6 +46,7 @@
       "contact": "Nina Nichols",
       "contact_email": "nina@newcastle.gov.uk",
       "slug": "newcastle-upon-tyne",
+      "population": 300000,
       "created_at": "2025-11-24T13:00:00.000Z",
       "updated_at": "2025-11-24T13:00:00.000Z"
     }
@@ -55,6 +59,7 @@
       "contact": "Nora North",
       "contact_email": "nora@northumberland.gov.uk",
       "slug": "northumberland",
+      "population": 320000,
       "created_at": "2025-11-24T13:00:00.000Z",
       "updated_at": "2025-11-24T13:00:00.000Z"
     }
@@ -67,6 +72,7 @@
       "contact": "Sally Sun",
       "contact_email": "sally@sunderland.gov.uk",
       "slug": "sunderland",
+      "population": 275000,
       "created_at": "2025-11-24T13:00:00.000Z",
       "updated_at": "2025-11-24T13:00:00.000Z"
     }
@@ -79,6 +85,7 @@
       "contact": "Megan Middle",
       "contact_email": "megan@middlesbrough.gov.uk",
       "slug": "middlesbrough",
+      "population": 140000,
       "created_at": "2025-11-24T13:00:00.000Z",
       "updated_at": "2025-11-24T13:00:00.000Z"
     }
@@ -91,6 +98,7 @@
       "contact": "Yasmin York",
       "contact_email": "yasmin@northyorks.gov.uk",
       "slug": "north-yorkshire",
+      "population": 615000,
       "created_at": "2025-11-24T13:00:00.000Z",
       "updated_at": "2025-11-24T13:00:00.000Z"
     }

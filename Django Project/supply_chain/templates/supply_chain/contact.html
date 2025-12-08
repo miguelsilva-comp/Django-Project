@@ -37,7 +37,7 @@ information provided below.</p>
 
 <div>
 <p><strong>For inquiries related to local councils or specific projects, please contact the relevant council directly. Below is a list
-of councils you can reach out to:</strong></p>
+of councils and specific project managers you can reach out to:</strong></p>
 
 <table>
     <tr>
@@ -51,6 +51,27 @@ of councils you can reach out to:</strong></p>
         <td>{{council.contact}}</td>
         <td>{{ council.contact_email }}</td>
        
+    </tr>
+    {% endfor %}
+    </table>
+</div>
+<div>
+<table>
+    <tr>
+        <th>Project</th>
+        <th>Council</th>
+        <th>Bidder Name</th>
+        <th>Bidder Email</th>
+
+    </tr>
+    {% for project in projects %}
+    <tr>
+        <td>{{ project.title }}</td>
+        <td>{{ project.council }}</td>
+        <td>{{ project.bidder }}</td>
+        <td>{{project.bidder_email}}</td>
+
+
     </tr>
     {% endfor %}
     </table>

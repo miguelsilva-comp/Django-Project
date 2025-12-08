@@ -7,6 +7,8 @@
       "description": "New construction of council estate housing.",
       "budget": 5000000,
       "council": 1,
+      "bidder": "Hawthorne Civil Engineering Ltd",
+      "bidder_email": "tenders@hawthornecivil.co.uk",
       "created_at": "2025-11-25T11:51:26.492Z",
       "updated_at": "2025-11-25T11:51:26.492Z"
     }
@@ -19,6 +21,8 @@
       "description": "Revitalisation of the town centre including pavements, lighting, and shopfront improvements.",
       "budget": 2400000,
       "council": 1,
+      "bidder": "BrightPath Urban Developments",
+      "bidder_email": "info@brightpathurban.com",
       "created_at": "2025-11-25T12:01:26.492Z",
       "updated_at": "2025-11-25T12:01:26.492Z"
     }
@@ -31,6 +35,8 @@
       "description": "Construction of new classrooms and expanded facilities to accommodate rising pupil numbers.",
       "budget": 950000,
       "council": 2,
+      "bidder": "EduBuild Contractors",
+      "bidder_email": "projects@edubuild.co.uk",
       "created_at": "2025-11-25T12:03:11.492Z",
       "updated_at": "2025-11-25T12:03:11.492Z"
     }
@@ -43,6 +49,8 @@
       "description": "Resurfacing of priority roads across the borough as part of annual highways maintenance.",
       "budget": 1800000,
       "council": 3,
+      "bidder": "Northway Highways Group",
+      "bidder_email": "tenders@northwayhighways.com",
       "created_at": "2025-11-25T12:05:22.492Z",
       "updated_at": "2025-11-25T12:05:22.492Z"
     }
@@ -55,6 +63,8 @@
       "description": "Upgrades to river barriers and drainage infrastructure to reduce flood risk.",
       "budget": 3200000,
       "council": 4,
+      "bidder": "RiverSafe Infrastructure Ltd",
+      "bidder_email": "contact@riversafeinfra.co.uk",
       "created_at": "2025-11-25T12:07:01.492Z",
       "updated_at": "2025-11-25T12:07:01.492Z"
     }
@@ -67,6 +77,8 @@
       "description": "Refurbishment of play areas, landscaping, and installation of CCTV in a major public park.",
       "budget": 700000,
       "council": 2,
+      "bidder": "GreenLeaf Landscape Services",
+      "bidder_email": "office@greenleafservices.uk",
       "created_at": "2025-11-25T12:09:26.492Z",
       "updated_at": "2025-11-25T12:09:26.492Z"
     }
@@ -79,6 +91,8 @@
       "description": "Expansion of the local household waste recycling centre to improve capacity and traffic flow.",
       "budget": 1400000,
       "council": 5,
+      "bidder": "EcoCycle Facility Solutions",
+      "bidder_email": "tenders@ecocyclefacilities.com",
       "created_at": "2025-11-25T12:12:12.492Z",
       "updated_at": "2025-11-25T12:12:12.492Z"
     }
@@ -91,6 +105,8 @@
       "description": "Refurbishment of gym, swimming facilities, and energy-efficient upgrades.",
       "budget": 2100000,
       "council": 1,
+      "bidder": "ActiveBuild Leisure Contractors",
+      "bidder_email": "projects@activebuild.co.uk",
       "created_at": "2025-11-25T12:14:06.492Z",
       "updated_at": "2025-11-25T12:14:06.492Z"
     }
@@ -103,6 +119,8 @@
       "description": "Upgrade of digital systems, cybersecurity improvements, and cloud migration.",
       "budget": 600000,
       "council": 4,
+      "bidder": "TechForward Public Sector Solutions",
+      "bidder_email": "info@techforwardpss.com",
       "created_at": "2025-11-25T12:17:55.492Z",
       "updated_at": "2025-11-25T12:17:55.492Z"
     }
@@ -115,11 +133,12 @@
       "description": "Conversion of outdated multi-storey car park into a safer, more modern facility with EV charging points.",
       "budget": 1750000,
       "council": 6,
+      "bidder": "MetroConstruct Ltd",
+      "bidder_email": "bids@metroconstruct.co.uk",
       "created_at": "2025-11-25T12:20:32.492Z",
       "updated_at": "2025-11-25T12:20:32.492Z"
     }
   },
-
   {
     "model": "supply_chain.project",
     "pk": 11,
@@ -128,6 +147,8 @@
       "description": "Renovation of treatment rooms, waiting areas, and installation of modern medical equipment.",
       "budget": 1250000,
       "council": 7,
+      "bidder": "HealthBuild Services",
+      "bidder_email": "contact@healthbuildservices.uk",
       "created_at": "2025-12-01T14:00:00Z",
       "updated_at": "2025-12-01T14:00:00Z"
     }
@@ -140,6 +161,8 @@
       "description": "Deployment of electric buses and charging stations to reduce emissions across the region.",
       "budget": 4800000,
       "council": 3,
+      "bidder": "EcoTransit Mobility Solutions",
+      "bidder_email": "tenders@ecotransitmobility.com",
       "created_at": "2025-12-01T14:00:00Z",
       "updated_at": "2025-12-01T14:00:00Z"
     }
@@ -152,6 +175,8 @@
       "description": "Planting of 15,000 trees in residential areas to improve air quality and biodiversity.",
       "budget": 350000,
       "council": 1,
+      "bidder": "CityGreens Environmental Works",
+      "bidder_email": "info@citygreensenv.co.uk",
       "created_at": "2025-12-01T14:00:00Z",
       "updated_at": "2025-12-01T14:00:00Z"
     }
@@ -164,6 +189,8 @@
       "description": "Replacement of outdated radio systems with an integrated digital network for faster response times.",
       "budget": 2200000,
       "council": 6,
+      "bidder": "RespondaTech Systems",
+      "bidder_email": "support@respondatech.com",
       "created_at": "2025-12-01T14:00:00Z",
       "updated_at": "2025-12-01T14:00:00Z"
     }
@@ -176,11 +203,11 @@
       "description": "Upgrades to football pitches, running tracks, lighting, and accessibility improvements.",
       "budget": 900000,
       "council": 4,
+      "bidder": "ProSport Facility Contractors",
+      "bidder_email": "projects@prosportfc.co.uk",
       "created_at": "2025-12-01T14:00:00Z",
       "updated_at": "2025-12-01T14:00:00Z"
     }
   }
-
-
 ]
 

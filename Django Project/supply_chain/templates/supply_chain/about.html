@@ -66,8 +66,30 @@ highlights the impact of public investment across the UK.</p>
     {% endfor %}
 </ul>
 </div>
+
 <div>
 <img src="{% static 'supply_chain/images/uk-gov-icon.png' %}" class="gov-icon">
+</div>
+</div>
+
+<div class="population_table">
+<div>
+<h1>Population Ranking</h1>
+</div>
+<div>
+    <table>
+    <tr>
+        <th>Council Name</th>
+        <th>Population</th>
+
+    </tr>
+    {% for council in councils %}
+    <tr>
+        <td>{{ council.name }}</td>
+        <td>{{council.population}}</td>
+    </tr>
+    {% endfor %}
+    </table>
 </div>
 </div>
 

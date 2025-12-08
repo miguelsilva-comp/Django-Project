@@ -36,7 +36,7 @@ def detail_council(request, slug):
 
 def about(request):
 
-    councils = Council.objects.all()
+    councils = Council.objects.order_by('-population').all()
     context = {
         'councils': councils,
     }
@@ -45,8 +45,10 @@ def about(request):
 def contact(request):
 
     councils = Council.objects.all()
+    projects = Project.objects.all()
     context = {
         'councils': councils,
+        'projects': projects,
     }
     return render(request, 'supply_chain/contact.html', context)
 
