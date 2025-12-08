@@ -1,5 +1,5 @@
 from django.http import HttpResponse
-from django.shortcuts import render
+from django.shortcuts import render, get_object_or_404
 
 from .models import Council
 
@@ -21,8 +21,8 @@ def all_councils(request):
 
     return render(request, 'supply_chain/all_councils_list.html', context)
 
-def detail_council(request, council_id):
-    council = Council.objects.get(id=council_id)
+def detail_council(request, slug):
+    council = get_object_or_404(Council,slug=slug)
     projects = Project.objects.filter(council=council)
     context = {
         'council': council,
