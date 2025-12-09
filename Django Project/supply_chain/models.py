@@ -12,6 +12,7 @@ class Council(models.Model):
 
     created_at = models.DateTimeField(auto_now_add=True)
     updated_at = models.DateTimeField(auto_now=True)
+
     population = models.PositiveIntegerField()
 
     def __str__(self):
@@ -28,11 +29,19 @@ class Project(models.Model):
     created_at = models.DateTimeField(auto_now_add=True)
     updated_at = models.DateTimeField(auto_now=True)
 
-    bidder = models.CharField(max_length=100, default='John Bidder')
-    bidder_email = models.EmailField(default='John@bidder.com')
+
 
 
 
 
     def __str__(self):
         return f'{self.title}'
+
+
+class Bidder(models.Model):
+    bidder_name = models.CharField(max_length=100)
+    bidder_email = models.EmailField(default='')
+    project = models.ForeignKey(Project, on_delete=models.CASCADE)
+
+    def __str__(self):
+        return f'{self.bidder_name} Bidder'

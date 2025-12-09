@@ -5,6 +5,8 @@ from .models import Council
 
 from .models import Project
 
+from .models import Bidder
+
 
 def index(request):
     return render(request, 'supply_chain/index.html')
@@ -44,11 +46,13 @@ def about(request):
 
 def contact(request):
 
-    councils = Council.objects.all()
-    projects = Project.objects.all()
+    councils = Council.objects.order_by('-name').all()
+    bidders = Bidder.objects.select_related('project').order_by('project__title').all()
+
+
     context = {
         'councils': councils,
-        'projects': projects,
+        'bidders': bidders,
     }
     return render(request, 'supply_chain/contact.html', context)
 

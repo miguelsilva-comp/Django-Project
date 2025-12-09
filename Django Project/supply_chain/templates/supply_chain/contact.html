@@ -64,12 +64,13 @@ of councils and specific project managers you can reach out to:</strong></p>
         <th>Bidder Email</th>
 
     </tr>
-    {% for project in projects %}
+    {% for bidder in bidders %}
     <tr>
-        <td>{{ project.title }}</td>
-        <td>{{ project.council }}</td>
-        <td>{{ project.bidder }}</td>
-        <td>{{project.bidder_email}}</td>
+        <td>{{ bidder.project }}</td>
+        <td>{{ bidder.project.council }}</td>
+        <td>{{ bidder.bidder_name }}</td>
+        <td>{{ bidder.bidder_email }}</td>
+
 
 
     </tr>

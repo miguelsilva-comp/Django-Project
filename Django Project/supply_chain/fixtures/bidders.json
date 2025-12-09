@@ -1,0 +1,407 @@
+[
+  {
+    "model": "supply_chain.bidder",
+    "pk": 1,
+    "fields": {
+      "bidder_name": "IronGate Construction",
+      "bidder_email": "contact@irongate.co.uk",
+      "project": 3
+    }
+  },
+  {
+    "model": "supply_chain.bidder",
+    "pk": 2,
+    "fields": {
+      "bidder_name": "Atlas Civil Works",
+      "bidder_email": "bids@atlascivil.com",
+      "project": 7
+    }
+  },
+  {
+    "model": "supply_chain.bidder",
+    "pk": 3,
+    "fields": {
+      "bidder_name": "Summit Build Group",
+      "bidder_email": "tenders@summitbuild.co.uk",
+      "project": 1
+    }
+  },
+  {
+    "model": "supply_chain.bidder",
+    "pk": 4,
+    "fields": {
+      "bidder_name": "UrbanCore Developments",
+      "bidder_email": "info@urbancore.co.uk",
+      "project": 12
+    }
+  },
+  {
+    "model": "supply_chain.bidder",
+    "pk": 5,
+    "fields": {
+      "bidder_name": "BrightStone Projects",
+      "bidder_email": "contact@brightstone.co.uk",
+      "project": 4
+    }
+  },
+  {
+    "model": "supply_chain.bidder",
+    "pk": 6,
+    "fields": {
+      "bidder_name": "MetroRise Construction",
+      "bidder_email": "bids@metrorise.com",
+      "project": 9
+    }
+  },
+  {
+    "model": "supply_chain.bidder",
+    "pk": 7,
+    "fields": {
+      "bidder_name": "EduWorks Ltd",
+      "bidder_email": "projects@eduworks.co.uk",
+      "project": 3
+    }
+  },
+  {
+    "model": "supply_chain.bidder",
+    "pk": 8,
+    "fields": {
+      "bidder_name": "NorthStar Builders",
+      "bidder_email": "info@northstarbuild.com",
+      "project": 15
+    }
+  },
+  {
+    "model": "supply_chain.bidder",
+    "pk": 9,
+    "fields": {
+      "bidder_name": "FoundationPlus",
+      "bidder_email": "bids@foundationplus.co.uk",
+      "project": 6
+    }
+  },
+  {
+    "model": "supply_chain.bidder",
+    "pk": 10,
+    "fields": {
+      "bidder_name": "RoadTech Infrastructure",
+      "bidder_email": "tenders@roadtechinfra.co.uk",
+      "project": 4
+    }
+  },
+  {
+    "model": "supply_chain.bidder",
+    "pk": 11,
+    "fields": {
+      "bidder_name": "AsphaltPro Group",
+      "bidder_email": "bids@asphaltpro.com",
+      "project": 4
+    }
+  },
+  {
+    "model": "supply_chain.bidder",
+    "pk": 12,
+    "fields": {
+      "bidder_name": "CivicWay Contractors",
+      "bidder_email": "contact@civicway.co.uk",
+      "project": 10
+    }
+  },
+  {
+    "model": "supply_chain.bidder",
+    "pk": 13,
+    "fields": {
+      "bidder_name": "AquaShield Engineering",
+      "bidder_email": "info@aquashield.co.uk",
+      "project": 5
+    }
+  },
+  {
+    "model": "supply_chain.bidder",
+    "pk": 14,
+    "fields": {
+      "bidder_name": "RiverGuard Solutions",
+      "bidder_email": "bids@riverguard.com",
+      "project": 5
+    }
+  },
+  {
+    "model": "supply_chain.bidder",
+    "pk": 15,
+    "fields": {
+      "bidder_name": "HydroCore Ltd",
+      "bidder_email": "tenders@hydrocore.co.uk",
+      "project": 11
+    }
+  },
+  {
+    "model": "supply_chain.bidder",
+    "pk": 16,
+    "fields": {
+      "bidder_name": "GreenScape Services",
+      "bidder_email": "contact@greenscape.co.uk",
+      "project": 6
+    }
+  },
+  {
+    "model": "supply_chain.bidder",
+    "pk": 17,
+    "fields": {
+      "bidder_name": "UrbanLeaf Landscapes",
+      "bidder_email": "info@urbanleaf.com",
+      "project": 13
+    }
+  },
+  {
+    "model": "supply_chain.bidder",
+    "pk": 18,
+    "fields": {
+      "bidder_name": "ParkCraft Ltd",
+      "bidder_email": "bids@parkcraft.co.uk",
+      "project": 6
+    }
+  },
+  {
+    "model": "supply_chain.bidder",
+    "pk": 19,
+    "fields": {
+      "bidder_name": "RecycleWorks Group",
+      "bidder_email": "info@recycleworks.com",
+      "project": 7
+    }
+  },
+  {
+    "model": "supply_chain.bidder",
+    "pk": 20,
+    "fields": {
+      "bidder_name": "EcoBuild Facilities",
+      "bidder_email": "bids@ecobuildfac.com",
+      "project": 14
+    }
+  },
+  {
+    "model": "supply_chain.bidder",
+    "pk": 21,
+    "fields": {
+      "bidder_name": "WasteFlow Systems",
+      "bidder_email": "tenders@wasteflow.co.uk",
+      "project": 7
+    }
+  },
+  {
+    "model": "supply_chain.bidder",
+    "pk": 22,
+    "fields": {
+      "bidder_name": "ActiveCore Builders",
+      "bidder_email": "projects@activecore.co.uk",
+      "project": 8
+    }
+  },
+  {
+    "model": "supply_chain.bidder",
+    "pk": 23,
+    "fields": {
+      "bidder_name": "FitSpace Contractors",
+      "bidder_email": "bids@fitspace.com",
+      "project": 8
+    }
+  },
+  {
+    "model": "supply_chain.bidder",
+    "pk": 24,
+    "fields": {
+      "bidder_name": "PulseBuild Group",
+      "bidder_email": "info@pulsebuild.co.uk",
+      "project": 1
+    }
+  },
+  {
+    "model": "supply_chain.bidder",
+    "pk": 25,
+    "fields": {
+      "bidder_name": "CyberWorks IT",
+      "bidder_email": "info@cyberworks.co.uk",
+      "project": 9
+    }
+  },
+  {
+    "model": "supply_chain.bidder",
+    "pk": 26,
+    "fields": {
+      "bidder_name": "CloudBridge Solutions",
+      "bidder_email": "bids@cloudbridge.com",
+      "project": 2
+    }
+  },
+  {
+    "model": "supply_chain.bidder",
+    "pk": 27,
+    "fields": {
+      "bidder_name": "SecurePath Systems",
+      "bidder_email": "tenders@securepath.co.uk",
+      "project": 9
+    }
+  },
+  {
+    "model": "supply_chain.bidder",
+    "pk": 28,
+    "fields": {
+      "bidder_name": "UrbanDeck Construction",
+      "bidder_email": "contact@urbandeck.co.uk",
+      "project": 10
+    }
+  },
+  {
+    "model": "supply_chain.bidder",
+    "pk": 29,
+    "fields": {
+      "bidder_name": "ConcreteRise Ltd",
+      "bidder_email": "bids@concreterise.com",
+      "project": 2
+    }
+  },
+  {
+    "model": "supply_chain.bidder",
+    "pk": 30,
+    "fields": {
+      "bidder_name": "ParkTech Solutions",
+      "bidder_email": "info@parktech.co.uk",
+      "project": 10
+    }
+  },
+  {
+    "model": "supply_chain.bidder",
+    "pk": 31,
+    "fields": {
+      "bidder_name": "MediBuild Contractors",
+      "bidder_email": "projects@medibuild.co.uk",
+      "project": 11
+    }
+  },
+  {
+    "model": "supply_chain.bidder",
+    "pk": 32,
+    "fields": {
+      "bidder_name": "CareSpace Developments",
+      "bidder_email": "info@carespace.com",
+      "project": 11
+    }
+  },
+  {
+    "model": "supply_chain.bidder",
+    "pk": 33,
+    "fields": {
+      "bidder_name": "HealthCore Ltd",
+      "bidder_email": "bids@healthcore.co.uk",
+      "project": 5
+    }
+  },
+  {
+    "model": "supply_chain.bidder",
+    "pk": 34,
+    "fields": {
+      "bidder_name": "VoltTransit Group",
+      "bidder_email": "tenders@volttransit.com",
+      "project": 12
+    }
+  },
+  {
+    "model": "supply_chain.bidder",
+    "pk": 35,
+    "fields": {
+      "bidder_name": "GreenMotion Transport",
+      "bidder_email": "info@greenmotion.co.uk",
+      "project": 12
+    }
+  },
+  {
+    "model": "supply_chain.bidder",
+    "pk": 36,
+    "fields": {
+      "bidder_name": "ChargeGrid Systems",
+      "bidder_email": "bids@chargegrid.com",
+      "project": 14
+    }
+  },
+  {
+    "model": "supply_chain.bidder",
+    "pk": 37,
+    "fields": {
+      "bidder_name": "UrbanForest Works",
+      "bidder_email": "info@urbanforest.co.uk",
+      "project": 13
+    }
+  },
+  {
+    "model": "supply_chain.bidder",
+    "pk": 38,
+    "fields": {
+      "bidder_name": "EcoRoots Planting",
+      "bidder_email": "bids@ecoroots.com",
+      "project": 13
+    }
+  },
+  {
+    "model": "supply_chain.bidder",
+    "pk": 39,
+    "fields": {
+      "bidder_name": "CityCanopy Ltd",
+      "bidder_email": "contact@citycanopy.co.uk",
+      "project": 1
+    }
+  },
+  {
+    "model": "supply_chain.bidder",
+    "pk": 40,
+    "fields": {
+      "bidder_name": "SignalTech Networks",
+      "bidder_email": "info@signaltech.com",
+      "project": 14
+    }
+  },
+  {
+    "model": "supply_chain.bidder",
+    "pk": 41,
+    "fields": {
+      "bidder_name": "RapidCom Systems",
+      "bidder_email": "bids@rapidcom.co.uk",
+      "project": 14
+    }
+  },
+  {
+    "model": "supply_chain.bidder",
+    "pk": 42,
+    "fields": {
+      "bidder_name": "BlueLight Digital",
+      "bidder_email": "tenders@bluelightdigital.com",
+      "project": 14
+    }
+  },
+  {
+    "model": "supply_chain.bidder",
+    "pk": 43,
+    "fields": {
+      "bidder_name": "ProTrack Surfaces",
+      "bidder_email": "info@protracksurfaces.co.uk",
+      "project": 15
+    }
+  },
+  {
+    "model": "supply_chain.bidder",
+    "pk": 44,
+    "fields": {
+      "bidder_name": "StadiumCore Ltd",
+      "bidder_email": "bids@stadiumcore.com",
+      "project": 15
+    }
+  },
+  {
+    "model": "supply_chain.bidder",
+    "pk": 45,
+    "fields": {
+      "bidder_name": "EliteSport Developments",
+      "bidder_email": "projects@elitesportdev.co.uk",
+      "project": 15
+    }
+  }
+]
