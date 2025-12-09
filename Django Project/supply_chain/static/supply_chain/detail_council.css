@@ -110,7 +110,7 @@ body{
 }
 
 .project-card:hover .project-details {
-    max-height: 500px; /* enough to show all details */
+    max-height: 500px;
     opacity: 1;
 }
 
@@ -127,11 +127,20 @@ body{
     background: #f5f7fa;
 }
 
-.back-icon{
+.back-icon {
+    position: fixed;
+    bottom: 80px;
+    left: 20px;
+    width: 112px;
+    height: 112px;
     cursor: pointer;
-    transition: transform 0.2s ease;
+    z-index: 9999;
 }
+
+
 
 .back-icon:hover {
     transform: translateY(-10px);
+
+
 }
