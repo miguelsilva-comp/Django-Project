@@ -1,0 +1,94 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f7fa;
+    color: #333;
+
+}
+
+
+
+.page {
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+
+}
+
+
+.header {
+    text-align: center;
+    
+    
+    
+    
+}
+
+.header h1 {
+    font-size: 2.2rem;
+    margin: 0;
+    color: #2a4861;
+}
+
+
+.council-list ul {
+    list-style: none;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 0 0 200px;
+}
+
+.council-item {
+    background: #ffffff;
+    padding: 12px 16px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+    display: flex;
+    align-items: center;
+}
+
+.council-item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.council-link {
+    text-decoration: none;
+    font-size: 1.1rem;
+    color: #1d3557;
+    font-weight: bold;
+}
+
+.council-link:hover {
+    color: #457b9d;
+}
+
+
+.empty-message {
+    font-style: italic;
+    color: #666;
+    text-align: center;
+}
+
+.home-icon {
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.home-icon:hover {
+    transform: translateY(-10px);
+    
+}
+
+
+
+

@@ -43,5 +43,6 @@ class Bidder(models.Model):
     bidder_email = models.EmailField(default='')
     project = models.ForeignKey(Project, on_delete=models.CASCADE)
 
+
     def __str__(self):
         return f'{self.bidder_name} Bidder'

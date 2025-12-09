@@ -1,0 +1,146 @@
+main {
+    min-height: 60vh;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-bottom: 100px;
+}
+
+
+
+
+
+
+
+.council-card {
+    width: 350px;
+    margin: 40px auto;
+    padding: 20px;
+
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.council-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+}
+
+
+.card-header {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #2a4861;
+    margin-bottom: 10px;
+}
+
+
+.card-details {
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+
+    transition: max-height 0.4s ease, opacity 0.3s ease;
+}
+
+
+.council-card:hover .card-details {
+    max-height: 200px;
+    opacity: 1;
+}
+
+
+.card-details p {
+    margin: 0;
+    padding: 6px 0;
+    font-size: 1.1rem;
+    color: #1d3557;
+}
+
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.project-card {
+    position: relative;
+    background-color: #f5f5f5;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+    overflow: hidden;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.25);
+}
+
+.project-title {
+    margin: 0;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.project-details {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease, opacity 0.3s ease;
+    opacity: 0;
+    margin-top: 10px;
+}
+
+.project-card:hover .project-details {
+    max-height: 500px;
+    opacity: 1;
+}
+
+.empty-message {
+    font-size: 1.2rem;
+    color: #555;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.footer {
+    text-align: left;
+    min-height: 50px;
+    background: #f5f7fa;
+}
+
+.back-icon {
+    position: fixed;
+    bottom: 80px;
+    left: 20px;
+    width: 112px;
+    height: 112px;
+    cursor: pointer;
+    z-index: 9999;
+}
+
+
+
+.back-icon:hover {
+    transform: translateY(-10px);
+
+
+}
