@@ -27,8 +27,52 @@
 
         <a class="link" href="{% url 'supply_chain:councils' %}">Click to View All Councils </a>
 
+   <form class="search_bar" method="get" action="{% url 'supply_chain:council-search' %}">
+    <input type="text" name="q" placeholder="Search council...">
+    <button type="submit">Search</button>
+</form>
+
+    {% if no_results %}
+    <p style="color:red;">No council found.</p>
+{% endif %}
+
+    {% if messages %}
+    <script>
+        {% for message in messages %}
+            alert("{{ message }}");
+        {% endfor %}
+    </script>
+{% endif %}
+
+
+
+
     </main>
+
+
+    <img src="{% static 'supply_chain/images/map.png' %}" class="map"></a>
+
+    <img src="{%  static 'supply_chain/images/pin.png '%}" class="pin"style="position:absolute;top:49%;left:47%" ><a/>
+
+    <img src="{%  static 'supply_chain/images/pin.png '%}" class="pin"style="position:absolute;top:50%;left:50%" ><a/>
+
+    <img src="{%  static 'supply_chain/images/pin.png '%}" class="pin" style="position:absolute;top:66%;left:49%"><a/>
+
+
+    <div class="stats" style="position:absolute;top:45%;left:35%">
+         Total Amount of Councils: {{ councils }}
+    </div>
+
+    <div class="stats" style="position:absolute;top:43%;left:50%">
+        Total amount of projects: {{ projects }}
+    </div>
+
+    <div class="stats" style="position:absolute;top:75%;left:38%">
+        Total amount of bidders: {{  bidders }}
+    </div>
 {% endblock %}
+
+
     <footer>
 
 

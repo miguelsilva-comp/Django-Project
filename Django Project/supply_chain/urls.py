@@ -10,4 +10,6 @@ urlpatterns = [
     path('<slug:slug>/', views.detail_council, name='detail'),
     path('about', views.about, name='about'),
     path('contact_us', views.contact, name='contact'),
+    path('search/councils/', views.council_search, name='council-search'),
+
 ]

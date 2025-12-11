@@ -131,6 +131,50 @@ tr:hover{
 
 }
 
+.map{
+    height:232px;
+    width:217px;
+    position:absolute;
+    bottom:25%;
+    left:45%;
+
+}
+
+.stats{
+    background-color: #badaef;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+    cursor: pointer;
+
+}
+
+.stats:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.25);
+}
+
+.pin{
+    height:50px;
+    width:50px;
+}
+
+.search_bar{
+    position:absolute;
+    top:30%;
+    left:80%;
+
+}
+
+.search_bar input{
+    height:20px;
+    width:200px;
+}
+
+
+
+
+
 
 
 

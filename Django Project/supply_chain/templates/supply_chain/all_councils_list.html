@@ -46,44 +46,48 @@
 
     <section class="council-list">
 
-        {% if not councils %}
+        {% if not page_obj %}
+    <p class="empty-message">There are no councils in the database.</p>
+{% else %}
 
-        <p class="empty-message">There are no councils in the database.</p>
+<ul>
+    {% for council in page_obj %}
+        <li class="council-item">
 
-        {% else %}
+            <a href="{% url 'supply_chain:detail' council.slug %}" class="council-link">
+                {{ council.name }} Council
+            </a>
 
-        <ul>
-
-            {% for council in councils %}
-            <li>
-
-            <li class="council-item">
-
-                <a href="{% url 'supply_chain:detail' council.slug %}" class="council-link">
-
-                    {{ council.name }} Council
-
-                </a>
-            </li>
-            <li style="float:right;font-family: Arial, sans-serif;">
-
-                   <span style="font-size: 14px;">
-                 &nbsp;&nbsp;Projects: {{ council.project_set.count }} </span>
-            </li>
-
-            </li>
-
-            {% endfor %}
+            <p class="project-count">
+                &nbsp;&nbsp;&nbsp;Projects: {{ council.project_set.count }}
+            </p>
+        </li>
+    {% endfor %}
+</ul>
 
 
-        </ul>
+{% endif %}
 
-        {% endif %}
 
     </section>
 
+<div class="pagination">
+    {% if page_obj.has_previous %}
+        <a href="?page={{ page_obj.previous_page_number }}">Previous</a>
+    {% endif %}
+
+    <span>Page {{ page_obj.number }} of {{ page_obj.paginator.num_pages }}</span>
+
+    {% if page_obj.has_next %}
+        <a href="?page={{ page_obj.next_page_number }}">Next</a>
+    {% endif %}
+</div>
+
 
 </main>
+
+<
+
 </body>
 {% endblock %}
 </html>
